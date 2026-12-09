@@ -1,0 +1,7 @@
+spring:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+  jpa:
+    defer-datasource-initialization: false

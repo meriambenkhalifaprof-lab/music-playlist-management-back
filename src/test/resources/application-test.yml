@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${PLAYLIST_TEST_DATABASE_URL}
+    username: ${PLAYLIST_TEST_DATABASE_USERNAME}
+    password: ${PLAYLIST_TEST_DATABASE_PASSWORD}
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+  jpa:
+    hibernate:
+      ddl-auto: validate

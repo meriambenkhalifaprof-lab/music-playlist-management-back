@@ -1,0 +1,15 @@
+spring:
+  profiles:
+    default: dev
+  app:
+    name: backend1
+  datasource:
+    url: jdbc:postgresql://localhost:5432/musicDB
+    username: "postgres"
+    password: "admin"
+  sql:
+    init:
+      mode: never
+  jpa:
+    hibernate:
+      ddl-auto: validate
